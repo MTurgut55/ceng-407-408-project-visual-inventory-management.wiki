@@ -1,5 +1,5 @@
 ** LITERATURE REVIEW**
-Table of Content
+**Table of Content**
 1.	Abstract
 2.	Introduction
 3.	Asset management system
@@ -10,7 +10,7 @@ Table of Content
 8.	References
 
 
-1.	Abstract
+1.	**Abstract**
 Todays, there are many establishments that have personal and joint tenancy assets. Reaching information about inventories and assets is very important for establishments. Having these information provides an advantages for elimination of deficiences and productive usage. Many asset management systems that offers change to manage all types of assets  were developed to provide these advantages. These systems are used in establishments like company. Besides they become popular different establishments. Using asset management system in universities makes advantages because of elimination of deficiences and productive usage features. Universities benefit many assets with today’s technologies for reaching qualified person.  Developing an asset management system that instructors and personnels can be got access enhances this qualitiy of education. The aim of this project is designing and making actual user friendly and web based asset management system that visualises floor of Cankaya University with real plans. In this way all instructors, personnels and directors can see all plans  smoothly while they management inventories of Cankaya University.
 
 
